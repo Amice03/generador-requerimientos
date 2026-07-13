@@ -1,0 +1,36 @@
+# Entorno Virtual
+venv/
+env/
+ENV/
+
+# Claves y configuraciones locales
+.env
+
+# Caché de compilación de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de PyInstaller (compilación)
+build/
+dist/
+
+# Documentos Word generados locales
+*.docx
+!assets/plantilla.docx
+
+# Ejemplos cargados por el usuario
+Fuentes_Transformacion_Digital/*
+!Fuentes_Transformacion_Digital/README_EJEMPLOS.txt
+Fuentes_Gobierno_Datos/*
+!Fuentes_Gobierno_Datos/README_EJEMPLOS.txt
+
+# Configuración de editores/IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
